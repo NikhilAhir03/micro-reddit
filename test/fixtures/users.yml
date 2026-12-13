@@ -1,0 +1,7 @@
+alice:
+  username: alice
+  email: alice@example.com
+
+bob:
+  username: bob
+  email: bob@example.com
